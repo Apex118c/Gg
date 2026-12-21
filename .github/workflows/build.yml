@@ -9,6 +9,7 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.11.1' }
+      - run: unzip -o apk-editor*.zip
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
